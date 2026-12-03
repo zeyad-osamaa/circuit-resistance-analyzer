@@ -1,0 +1,17 @@
+# Build output
+bin/
+obj/
+*.o
+*.exe
+circuit_analyzer
+
+# IDE files
+*.cbp
+*.layout
+*.depend
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.*
